@@ -1,16 +1,25 @@
-## Hi there 👋
+# Ganesh Babu Devalla
 
-<!--
-**devallaganeshbabu/devallaganeshbabu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer** based in Dublin, Ireland — open to roles anywhere in Ireland.
 
-Here are some ideas to get you started:
+I spent 1 year at ZENK building a healthcare compliance platform with Next.js, React, TypeScript, Node.js, Prisma, PostgreSQL, REST APIs, Docker and AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+
+- MSc Blockchain Technologies, ATU
+- Thesis: *Blockchain-Based Communication for IoT Devices*
+
+## Skills
+
+- **Frontend:** Next.js, React, TypeScript
+- **Backend:** Node.js, Prisma, REST APIs
+- **Database:** PostgreSQL
+- **DevOps & Cloud:** Docker, AWS
+- **Interests:** Blockchain Technologies, IoT
+
+## Links
+
+- Portfolio: https://devallaganeshbabu.github.io
+- LinkedIn: http://www.linkedin.com/in/devalla-ganeshbabu-4a3aa9211
+- Credly: https://www.credly.com/users/devalla-ganeshbabu/badges/credly
+- Email: devallaganeshbabu07@gmail.com
